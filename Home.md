@@ -5,6 +5,7 @@ Welcome to the rozer wiki!
 (lowest to highest)
 
 ```
+: , []                   LR map entries
 := += == != <= >= < >    LR
 || &&                    LR
 !                        unary
@@ -13,4 +14,9 @@ Welcome to the rozer wiki!
 f()                      function invocation
 .                        RL member selection
 ()                       grouping
+
+[ "a": "alpha", "b": "beta" ]
+
 ```
+
+ 
